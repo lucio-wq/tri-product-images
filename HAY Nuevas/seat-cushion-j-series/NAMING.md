@@ -2,44 +2,44 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Silla | Tapizado |
+| SKU | Color | Modelo |
 |---|---|---|
-| AB564-B301-AA43-01RM | J41 | Atlas 931 |
-| AB564-B301-AA04-01AY | J41 | Mode 009 |
-| AB564-B301-AA01-01FB | J41 | Remix 233 |
-| AB564-B301-AA23-01TZ | J41 | Bolgheri beige |
-| AB564-B301-AA36-02AS | J41 | Sense coñac |
-| AB564-B301-AA36-02BC | J41 | Sense negro |
-| AB564-B303-AA43-01RM | J42 | Atlas 931 |
-| AB564-B303-AA04-01AY | J42 | Mode 009 |
-| AB564-B303-AA01-01FB | J42 | Remix 233 |
-| AB564-B303-AA23-01TZ | J42 | Bolgheri beige |
-| AB564-B303-AA36-02AS | J42 | Sense coñac |
-| AB564-B303-AA36-02BC | J42 | Sense negro |
-| AB564-B305-AA43-01RM | J77 | Atlas 931 |
-| AB564-B305-AA04-01AT | J77 | Mode 002 |
-| AB564-B305-AA04-01AY | J77 | Mode 009 |
-| AB564-B305-AA01-01FB | J77 | Remix 233 |
-| AB564-B305-AA01-01LJ | J77 | Remix 606 |
-| AB564-B305-AA23-01TZ | J77 | Bolgheri beige |
-| AB564-B305-AA36-02AS | J77 | Sense coñac |
-| AB564-B305-AA36-02BC | J77 | Sense negro |
-| AB564-B307-AA43-01RM | J104 | Atlas 931 |
-| AB564-B307-AA04-01AT | J104 | Mode 002 |
-| AB564-B307-AA04-01AY | J104 | Mode 009 |
-| AB564-B307-AA01-01FB | J104 | Remix 233 |
-| AB564-B307-AA01-01LJ | J104 | Remix 606 |
-| AB564-B307-AA23-01TZ | J104 | Bolgheri beige |
-| AB564-B307-AA36-02AS | J104 | Sense coñac |
-| AB564-B307-AA36-02BC | J104 | Sense negro |
-| AB564-B309-AA43-01RM | J110 | Atlas 931 |
-| AB564-B309-AA04-01AT | J110 | Mode 002 |
-| AB564-B309-AA04-01AY | J110 | Mode 009 |
-| AB564-B309-AA01-01FB | J110 | Remix 233 |
-| AB564-B309-AA01-01LJ | J110 | Remix 606 |
-| AB564-B309-AA23-01TZ | J110 | Bolgheri beige |
-| AB564-B309-AA36-02AS | J110 | Sense coñac |
-| AB564-B309-AA36-02BC | J110 | Sense negro |
+| AB564-B305-AA43-01RM | Atlas 931 | J77 |
+| AB564-B305-AA04-01AT | Mode 002 | J77 |
+| AB564-B305-AA04-01AY | Mode 009 | J77 |
+| AB564-B305-AA01-01FB | Remix 233 | J77 |
+| AB564-B305-AA01-01LJ | Remix 606 | J77 |
+| AB564-B301-AA43-01RM | Atlas 931 | J41 |
+| AB564-B301-AA04-01AY | Mode 009 | J41 |
+| AB564-B301-AA01-01FB | Remix 233 | J41 |
+| AB564-B303-AA43-01RM | Atlas 931 | J42 |
+| AB564-B303-AA04-01AY | Mode 009 | J42 |
+| AB564-B303-AA01-01FB | Remix 233 | J42 |
+| AB564-B307-AA43-01RM | Atlas 931 | J104 |
+| AB564-B307-AA04-01AT | Mode 002 | J104 |
+| AB564-B307-AA04-01AY | Mode 009 | J104 |
+| AB564-B307-AA01-01FB | Remix 233 | J104 |
+| AB564-B307-AA01-01LJ | Remix 606 | J104 |
+| AB564-B309-AA43-01RM | Atlas 931 | J110 |
+| AB564-B309-AA04-01AT | Mode 002 | J110 |
+| AB564-B309-AA04-01AY | Mode 009 | J110 |
+| AB564-B309-AA01-01FB | Remix 233 | J110 |
+| AB564-B309-AA01-01LJ | Remix 606 | J110 |
+| AB564-B305-AA23-01TZ | Bolgheri Beige | J77 |
+| AB564-B301-AA23-01TZ | Bolgheri Beige | J41 |
+| AB564-B303-AA23-01TZ | Bolgheri Beige | J42 |
+| AB564-B307-AA23-01TZ | Bolgheri Beige | J104 |
+| AB564-B309-AA23-01TZ | Bolgheri Beige | J110 |
+| AB564-B305-AA36-02BC | Sense Black | J77 |
+| AB564-B305-AA36-02AS | Sense Cognac | J77 |
+| AB564-B301-AA36-02BC | Sense Black | J41 |
+| AB564-B301-AA36-02AS | Sense Cognac | J41 |
+| AB564-B303-AA36-02BC | Sense Black | J42 |
+| AB564-B303-AA36-02AS | Sense Cognac | J42 |
+| AB564-B307-AA36-02BC | Sense Black | J104 |
+| AB564-B307-AA36-02AS | Sense Cognac | J104 |
+| AB564-B309-AA36-02BC | Sense Black | J110 |
+| AB564-B309-AA36-02AS | Sense Cognac | J110 |
 
 ## File naming pattern para lifestyle
 

@@ -4,11 +4,11 @@
 
 | SKU | Color |
 |---|---|
-| AE797-A622 | Base beige, asiento arroz |
-| AE796-A620 | Base negra, asiento azul celeste |
-| AE796-A617 | Base negra, asiento negro |
-| AE796-A623 | Base negra, asiento verde petróleo |
-| AE798-A619 | Base océano, asiento océano |
+| AE797-A622 | Beige / Rice |
+| AE796-A620 | Black / Azure blue |
+| AE796-A617 | Black / Black |
+| AE796-A623 | Black / Petrol green |
+| AE798-A619 | Ocean / Ocean |
 
 ## File naming pattern para lifestyle
 

@@ -4,9 +4,9 @@
 
 | SKU | Color |
 |---|---|
-| AA597-A221 | Gris cielo |
-| AA597-A219 | Negro |
-| AA597-A220 | Rojo lava |
+| AA597-A219 | Black |
+| AA597-A220 | Lava red |
+| AA597-A221 | Sky grey |
 
 ## File naming pattern para lifestyle
 

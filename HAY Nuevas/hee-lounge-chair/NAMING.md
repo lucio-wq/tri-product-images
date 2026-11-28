@@ -4,12 +4,12 @@
 
 | SKU | Color |
 |---|---|
-| AA601-A225 | Blanco |
-| AA601-A222 | Gris asfalto |
-| AA601-A219 | Negro |
-| AA601-A223 | Verde otoño |
-| AA601-A224 | Óxido |
-| AA601-C191 | Galvanizado en caliente |
+| AA601-A222 | Asphalt grey |
+| AA601-A219 | Black |
+| AA601-A223 | Fall green |
+| AA601-A224 | Rust |
+| AA601-A225 | White |
+| AA601-C191 | Hot galvanised |
 
 ## File naming pattern para lifestyle
 

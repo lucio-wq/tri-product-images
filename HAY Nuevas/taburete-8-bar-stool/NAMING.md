@@ -2,16 +2,16 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Altura | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AE434-A406 | Bajo, asiento H65 | Cáscara de huevo |
-| AE435-A406 | Bajo, asiento H65 | Jade suave |
-| AE436-A400 | Bajo, asiento H65 | Negro |
-| AE433-A406 | Bajo, asiento H65 | Rojo señal |
-| AE438-A406 | Alto, asiento H75 | Cáscara de huevo |
-| AE439-A406 | Alto, asiento H75 | Jade suave |
-| AE440-A400 | Alto, asiento H75 | Negro |
-| AE437-A406 | Alto, asiento H75 | Rojo señal |
+| AE436-A400 | Black | Low H65 |
+| AE434-A406 | Eggshell | Low H65 |
+| AE433-A406 | Signal red | Low H65 |
+| AE435-A406 | Soft jade | Low H65 |
+| AE440-A400 | Black | High H75 |
+| AE438-A406 | Eggshell | High H75 |
+| AE437-A406 | Signal red | High H75 |
+| AE439-A406 | Soft jade | High H75 |
 
 ## File naming pattern para lifestyle
 

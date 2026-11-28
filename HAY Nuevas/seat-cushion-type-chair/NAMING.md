@@ -4,10 +4,10 @@
 
 | SKU | Color |
 |---|---|
-| AE393-D509 | Ocre |
-| AE393-D508 | Plata |
-| AE393-D511 | Rayas gris y negro |
-| AE393-D510 | Rayas naranja y marrón |
+| AE393-D511 | Grey black stripe |
+| AE393-D509 | Ochre |
+| AE393-D510 | Orange brown stripe |
+| AE393-D508 | Silver |
 
 ## File naming pattern para lifestyle
 

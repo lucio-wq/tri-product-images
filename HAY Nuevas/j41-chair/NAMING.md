@@ -2,16 +2,16 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Acabado |
+| SKU | Color |
 |---|---|
-| AA565-A213 | Haya natural |
-| AA565-A208 | Haya lacada negra |
-| AA565-A209 | Haya lacada blanca |
-| AA565-B572 | Haya lacada gris cálido |
-| AA565-C451 | Haya lacada salvia |
-| AA565-A210 | Roble lacado |
-| AA565-A207 | Roble aceitado |
-| AA565-C921 | Roble aceitado oscuro |
+| AA565-A213 | Nature beech |
+| AA565-A208 | Black lacquered beech |
+| AA565-C451 | Sage lacquered beech |
+| AA565-B572 | Warm grey lacquered beech |
+| AA565-A209 | White lacquered beech |
+| AA565-C921 | Dark oiled oak |
+| AA565-A210 | Lacquered oak |
+| AA565-A207 | Oiled oak |
 
 ## File naming pattern para lifestyle
 

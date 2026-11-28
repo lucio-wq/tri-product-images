@@ -2,20 +2,20 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Altura | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AA599-A225 | Bajo, asiento H65 | Blanco |
-| AA599-A222 | Bajo, asiento H65 | Gris asfalto |
-| AA599-A219 | Bajo, asiento H65 | Negro |
-| AA599-A223 | Bajo, asiento H65 | Verde otoño |
-| AA599-A224 | Bajo, asiento H65 | Óxido |
-| AA600-A225 | Alto, asiento H75 | Blanco |
-| AA600-A222 | Alto, asiento H75 | Gris asfalto |
-| AA600-A219 | Alto, asiento H75 | Negro |
-| AA600-A223 | Alto, asiento H75 | Verde otoño |
-| AA600-A224 | Alto, asiento H75 | Óxido |
-| AA599-C191 | Bajo, asiento H65 | Galvanizado en caliente |
-| AA600-C191 | Alto, asiento H75 | Galvanizado en caliente |
+| AA599-A222 | Asphalt grey | Low H65 |
+| AA599-A219 | Black | Low H65 |
+| AA599-A223 | Fall green | Low H65 |
+| AA599-A224 | Rust | Low H65 |
+| AA599-A225 | White | Low H65 |
+| AA600-A222 | Asphalt grey | High H75 |
+| AA600-A219 | Black | High H75 |
+| AA600-A223 | Fall green | High H75 |
+| AA600-A224 | Rust | High H75 |
+| AA600-A225 | White | High H75 |
+| AA599-C191 | Hot galvanised | Low H65 |
+| AA600-C191 | Hot galvanised | High H75 |
 
 ## File naming pattern para lifestyle
 

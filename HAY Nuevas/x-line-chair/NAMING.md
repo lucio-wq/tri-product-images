@@ -2,33 +2,33 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Base | Color |
+| SKU | Color | Base |
 |---|---|---|
-| AF247-E683 | A juego, lacada | Azul empolvado |
-| AF241-E677 | A juego, lacada | Blanco tiza |
-| AF246-E682 | A juego, lacada | Musgo |
-| AF240-E676 | A juego, lacada | Negro |
-| AF243-E679 | A juego, lacada | Rojo hierro |
-| AF242-E678 | A juego, lacada | Tilo pálido |
-| AF244-E680 | A juego, lacada | Verde otoño |
-| AF245-E681 | A juego, lacada | Verde puerro |
-| AF239-E683 | Cromada, interior | Azul empolvado |
-| AF239-E677 | Cromada, interior | Blanco tiza |
-| AF239-E682 | Cromada, interior | Musgo |
-| AF239-E676 | Cromada, interior | Negro |
-| AF239-E679 | Cromada, interior | Rojo hierro |
-| AF239-E678 | Cromada, interior | Tilo pálido |
-| AF239-E680 | Cromada, interior | Verde otoño |
-| AF239-E681 | Cromada, interior | Verde puerro |
-| AF239-E675 | Cromada, interior | Cromado |
-| AF238-E683 | Galvanizada, exterior | Azul empolvado |
-| AF238-E677 | Galvanizada, exterior | Blanco tiza |
-| AF238-E682 | Galvanizada, exterior | Musgo |
-| AF238-E676 | Galvanizada, exterior | Negro |
-| AF238-E679 | Galvanizada, exterior | Rojo hierro |
-| AF238-E678 | Galvanizada, exterior | Tilo pálido |
-| AF238-E680 | Galvanizada, exterior | Verde otoño |
-| AF238-E681 | Galvanizada, exterior | Verde puerro |
+| AF244-E680 | Autumn green | A juego |
+| AF240-E676 | Black | A juego |
+| AF241-E677 | Chalk white | A juego |
+| AF243-E679 | Iron red | A juego |
+| AF245-E681 | Leek green | A juego |
+| AF246-E682 | Moss | A juego |
+| AF242-E678 | Pale linden | A juego |
+| AF247-E683 | Powder blue | A juego |
+| AF239-E680 | Autumn green | Chromed |
+| AF239-E676 | Black | Chromed |
+| AF239-E677 | Chalk white | Chromed |
+| AF239-E679 | Iron red | Chromed |
+| AF239-E681 | Leek green | Chromed |
+| AF239-E682 | Moss | Chromed |
+| AF239-E678 | Pale linden | Chromed |
+| AF239-E683 | Powder blue | Chromed |
+| AF239-E675 | Chromed | Chromed |
+| AF238-E680 | Autumn green | Hot galvanised |
+| AF238-E676 | Black | Hot galvanised |
+| AF238-E677 | Chalk white | Hot galvanised |
+| AF238-E679 | Iron red | Hot galvanised |
+| AF238-E681 | Leek green | Hot galvanised |
+| AF238-E682 | Moss | Hot galvanised |
+| AF238-E678 | Pale linden | Hot galvanised |
+| AF238-E683 | Powder blue | Hot galvanised |
 
 ## File naming pattern para lifestyle
 

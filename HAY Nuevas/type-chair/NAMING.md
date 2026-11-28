@@ -4,7 +4,7 @@
 
 | SKU | Color |
 |---|---|
-| AE005-D360 | Gris plata |
+| AE005-D360 | Silver grey |
 
 ## File naming pattern para lifestyle
 

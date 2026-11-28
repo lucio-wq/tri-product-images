@@ -4,16 +4,16 @@ Producto creado a mano (no está en el CoreAssortment). Los packshots están en 
 
 ## Variants
 
-| SKU | Acabado | EAN |
+| SKU | Color | EAN |
 |---|---|---|
-| AE862-A528-AR16 | Azul profundo, linóleo azul ahumado | (sin EAN) |
-| AE861-A528-AR13 | Burdeos, linóleo burdeos | (sin EAN) |
-| AE859-A528-AR07 | Roble lacado, linóleo gris | (sin EAN) |
-| AE859-A528-AR05 | Roble lacado, tablero de roble | (sin EAN) |
+| AE861-A528-AR13 | Bordeaux / Burgundy linoleum | (sin EAN) |
+| AE862-A528-AR16 | Deep blue / Smokey blue linoleum | (sin EAN) |
+| AE859-A528-AR07 | Lacquered oak / Grey linoleum | (sin EAN) |
+| AE859-A528-AR05 | Lacquered oak / Lacquered oak veneer | (sin EAN) |
 
 ## Packshots ya subidos (no tocar los nombres, el CSV los usa)
-- `cph-20-coffee-table_deep-blue_packshot.jpg`
 - `cph-20-coffee-table_bordeaux_packshot.jpg`
+- `cph-20-coffee-table_deep-blue_packshot.jpg`
 - `cph-20-coffee-table_lacquered-oak-grey-linoleum_packshot.jpg`
 - `cph-20-coffee-table_lacquered-oak_packshot.jpg`
 
@@ -21,7 +21,6 @@ Producto creado a mano (no está en el CoreAssortment). Los packshots están en 
 
 - `cph-20-coffee-table_lifestyle-01.jpg` (la más representativa, va como hover de la card)
 - `cph-20-coffee-table_lifestyle-02.jpg`
-- `cph-20-coffee-table_lifestyle-03.jpg`
 - ... etc
 
 ## Rules

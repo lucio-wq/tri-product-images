@@ -2,18 +2,18 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Espuma | Color |
+| SKU | Color | Espuma |
 |---|---|---|
-| AF617-B280-AV12 | CMHR | Blanco crema |
-| AF617-B280-AV15 | CMHR | Gris cielo |
-| AF617-B280-AV11 | CMHR | Negro |
-| AF617-B280-AV14 | CMHR | Rojo hierro |
-| AF617-B280-AV13 | CMHR | Verde tomillo |
-| AF617-B279-AV12 | Estándar | Blanco crema |
-| AF617-B279-AV15 | Estándar | Gris cielo |
-| AF617-B279-AV11 | Estándar | Negro |
-| AF617-B279-AV14 | Estándar | Rojo hierro |
-| AF617-B279-AV13 | Estándar | Verde tomillo |
+| AF617-B280-AV11 | Black | CMHR |
+| AF617-B280-AV12 | Cream white | CMHR |
+| AF617-B280-AV14 | Iron red | CMHR |
+| AF617-B280-AV15 | Sky grey | CMHR |
+| AF617-B280-AV13 | Thyme green | CMHR |
+| AF617-B279-AV11 | Black | Estándar |
+| AF617-B279-AV12 | Cream white | Estándar |
+| AF617-B279-AV14 | Iron red | Estándar |
+| AF617-B279-AV15 | Sky grey | Estándar |
+| AF617-B279-AV13 | Thyme green | Estándar |
 
 ## File naming pattern para lifestyle
 

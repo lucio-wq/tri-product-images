@@ -2,20 +2,20 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Formato | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AF764-F696-AV20 | Cuadrada L55 x W55 x H74 | Antracita |
-| AF765-F696-AV21 | Cuadrada L55 x W55 x H74 | Blanco crema |
-| AF766-F696-AV22 | Cuadrada L55 x W55 x H74 | Gris plata |
-| AF764-F694-AV20 | Redonda Ø55 x H74 | Antracita |
-| AF765-F694-AV21 | Redonda Ø55 x H74 | Blanco crema |
-| AF766-F694-AV22 | Redonda Ø55 x H74 | Gris plata |
-| AF764-F697-AV20 | Rectangular L60 x W70 x H74 | Antracita |
-| AF765-F697-AV21 | Rectangular L60 x W70 x H74 | Blanco crema |
-| AF766-F697-AV22 | Rectangular L60 x W70 x H74 | Gris plata |
-| AF764-F695-AV20 | Redonda Ø80 x H74 | Antracita |
-| AF765-F695-AV21 | Redonda Ø80 x H74 | Blanco crema |
-| AF766-F695-AV22 | Redonda Ø80 x H74 | Gris plata |
+| AF764-F696-AV20 | Anthracite | L55 x W55 x H74 |
+| AF765-F696-AV21 | Cream white | L55 x W55 x H74 |
+| AF766-F696-AV22 | Silver grey | L55 x W55 x H74 |
+| AF764-F694-AV20 | Anthracite | Ø55 x H74 |
+| AF765-F694-AV21 | Cream white | Ø55 x H74 |
+| AF766-F694-AV22 | Silver grey | Ø55 x H74 |
+| AF764-F697-AV20 | Anthracite | L60 x W70 x H74 |
+| AF765-F697-AV21 | Cream white | L60 x W70 x H74 |
+| AF766-F697-AV22 | Silver grey | L60 x W70 x H74 |
+| AF764-F695-AV20 | Anthracite | Ø80 x H74 |
+| AF765-F695-AV21 | Cream white | Ø80 x H74 |
+| AF766-F695-AV22 | Silver grey | Ø80 x H74 |
 
 ## File naming pattern para lifestyle
 

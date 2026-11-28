@@ -2,18 +2,18 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Tamaño | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AD128-C956-AN03 | L111 x W23 | Azul oscuro |
-| AD128-C956-AM93 | L111 x W23 | Beige |
-| AD128-C956-AH67 | L111 x W23 | Oliva |
-| AD128-C956-AN04 | L111 x W23 | Rojo |
-| AD128-C957-AN03 | L140 x W23 | Azul oscuro |
-| AD128-C957-AM93 | L140 x W23 | Beige |
-| AD128-C957-AH67 | L140 x W23 | Oliva |
-| AD128-C958-AN03 | L190 x W32 | Azul oscuro |
-| AD128-C958-AM93 | L190 x W32 | Beige |
-| AD128-C958-AH67 | L190 x W32 | Oliva |
+| AD128-C956-AM93 | Beige | L111 x W23 |
+| AD128-C956-AN03 | Dark blue | L111 x W23 |
+| AD128-C956-AH67 | Olive | L111 x W23 |
+| AD128-C956-AN04 | Red | L111 x W23 |
+| AD128-C957-AM93 | Beige | L140 x W23 |
+| AD128-C957-AN03 | Dark blue | L140 x W23 |
+| AD128-C957-AH67 | Olive | L140 x W23 |
+| AD128-C958-AM93 | Beige | L190 x W32 |
+| AD128-C958-AN03 | Dark blue | L190 x W32 |
+| AD128-C958-AH67 | Olive | L190 x W32 |
 
 ## File naming pattern para lifestyle
 

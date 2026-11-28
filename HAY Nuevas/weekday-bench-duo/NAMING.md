@@ -4,9 +4,9 @@
 
 | SKU | Color |
 |---|---|
-| AD127-C953-AN01 | Asiento azul acero, patas oliva |
-| AD127-C953-AM99 | Asiento oliva, patas rojo vino |
-| AD127-C953-AN02 | Asiento rojo vino, patas azul acero |
+| AD127-C953-AM99 | Olive / Wine red |
+| AD127-C953-AN01 | Steel blue / Olive |
+| AD127-C953-AN02 | Wine red / Steel blue |
 
 ## File naming pattern para lifestyle
 

@@ -4,11 +4,11 @@
 
 | SKU | Color |
 |---|---|
-| AA602-A227 | Amarillo claro |
-| AA602-A226 | Antracita |
-| AA602-A231 | Blanco crema |
-| AA602-A230 | Gris azulado |
-| AA602-A228 | Oliva |
+| AA602-A226 | Anthracite |
+| AA602-A230 | Blue grey |
+| AA602-A231 | Cream white |
+| AA602-A227 | Light yellow |
+| AA602-A228 | Olive |
 
 ## File naming pattern para lifestyle
 

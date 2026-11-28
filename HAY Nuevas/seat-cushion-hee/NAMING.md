@@ -2,14 +2,14 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Para | Color |
+| SKU | Color | Modelo |
 |---|---|---|
-| AB563-B295-AF12 | Hee Dining Chair | Antracita |
-| AB563-B295-AB30 | Hee Dining Chair | Gris cielo |
-| AB563-B299-AF12 | Hee Bar Stool | Antracita |
-| AB563-B299-AB30 | Hee Bar Stool | Gris cielo |
-| AB563-B297-AF12 | Hee Lounge Chair | Antracita |
-| AB563-B297-AB30 | Hee Lounge Chair | Gris cielo |
+| AB563-B299-AF12 | Anthracite | Bar stool |
+| AB563-B299-AB30 | Sky grey | Bar stool |
+| AB563-B295-AF12 | Anthracite | Dining chair |
+| AB563-B295-AB30 | Sky grey | Dining chair |
+| AB563-B297-AF12 | Anthracite | Lounge chair |
+| AB563-B297-AB30 | Sky grey | Lounge chair |
 
 ## File naming pattern para lifestyle
 

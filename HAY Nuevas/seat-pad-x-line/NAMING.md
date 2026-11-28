@@ -2,14 +2,14 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Versión | Color |
+| SKU | Color | Uso |
 |---|---|---|
-| AE924-E652-AR98 | Exterior, tejido | Antracita |
-| AE924-E652-AR96 | Exterior, tejido | Gris cielo |
-| AE924-E652-AR97 | Exterior, tejido | Oliva |
-| AE924-E652-AR99 | Exterior, tejido | Rojo hierro |
-| AE927-E992-AR95 | Interior, cuero Scozia | Coñac |
-| AE927-E992-AR94 | Interior, cuero Scozia | Negro |
+| AE924-E652-AR98 | Anthracite | Exterior |
+| AE924-E652-AR99 | Iron red | Exterior |
+| AE924-E652-AR97 | Olive | Exterior |
+| AE924-E652-AR96 | Sky grey | Exterior |
+| AE927-E992-AR94 | Black leather | Interior |
+| AE927-E992-AR95 | Cognac leather | Interior |
 
 ## File naming pattern para lifestyle
 

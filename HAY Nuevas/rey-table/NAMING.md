@@ -2,13 +2,13 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Acabado |
+| SKU | Color |
 |---|---|
-| AB801-B676-AH62 | Azul pizarra, laminado Gull |
-| AB802-B676-AH63 | Azul profundo, laminado azul real |
-| AB803-B676-AH64 | Dorado, laminado blanco marfil |
-| AB803-B676-AH65 | Dorado, tablero de haya lacada |
-| AB800-B676-AH61 | Negro profundo, laminado Vulcano |
+| AB800-B676-AH61 | Deep black / Vulcano laminate |
+| AB802-B676-AH63 | Deep blue / Royal blue laminate |
+| AB803-B676-AH65 | Golden / Golden lacquered |
+| AB803-B676-AH64 | Golden / Ivory white laminate |
+| AB801-B676-AH62 | Slate blue / Gull laminate |
 
 ## File naming pattern para lifestyle
 

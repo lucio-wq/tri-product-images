@@ -2,19 +2,19 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Tamaño | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AD126-C953-AM96 | W111 x D23 x H45 | Azul acero |
-| AD126-C953-AM97 | W111 x D23 x H45 | Azul celeste |
-| AD126-C953-AM86 | W111 x D23 x H45 | Natural |
-| AD126-C953-AM95 | W111 x D23 x H45 | Oliva |
-| AD126-C953-AM98 | W111 x D23 x H45 | Rojo vino |
-| AD126-C954-AM96 | W140 x D23 x H45 | Azul acero |
-| AD126-C954-AM86 | W140 x D23 x H45 | Natural |
-| AD126-C954-AM95 | W140 x D23 x H45 | Oliva |
-| AD126-C955-AM96 | W190 x D32 x H45 | Azul acero |
-| AD126-C955-AM86 | W190 x D32 x H45 | Natural |
-| AD126-C955-AM95 | W190 x D32 x H45 | Oliva |
+| AD126-C953-AM97 | Azure blue | W111 x D23 x H45 |
+| AD126-C953-AM95 | Olive | W111 x D23 x H45 |
+| AD126-C953-AM96 | Steel blue | W111 x D23 x H45 |
+| AD126-C953-AM86 | Water-based | W111 x D23 x H45 |
+| AD126-C953-AM98 | Wine red | W111 x D23 x H45 |
+| AD126-C954-AM95 | Olive | W140 x D23 x H45 |
+| AD126-C954-AM96 | Steel blue | W140 x D23 x H45 |
+| AD126-C954-AM86 | Water-based | W140 x D23 x H45 |
+| AD126-C955-AM95 | Olive | W190 x D32 x H45 |
+| AD126-C955-AM96 | Steel blue | W190 x D32 x H45 |
+| AD126-C955-AM86 | Water-based | W190 x D32 x H45 |
 
 ## File naming pattern para lifestyle
 

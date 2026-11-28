@@ -2,14 +2,14 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Altura | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AA595-A221 | Bajo, H65 | Gris cielo |
-| AA595-A219 | Bajo, H65 | Negro |
-| AA595-A220 | Bajo, H65 | Rojo lava |
-| AA596-A221 | Alto, H76 | Gris cielo |
-| AA596-A219 | Alto, H76 | Negro |
-| AA596-A220 | Alto, H76 | Rojo lava |
+| AA595-A219 | Black | Low H65 |
+| AA595-A220 | Lava red | Low H65 |
+| AA595-A221 | Sky grey | Low H65 |
+| AA596-A219 | Black | High H76 |
+| AA596-A220 | Lava red | High H76 |
+| AA596-A221 | Sky grey | High H76 |
 
 ## File naming pattern para lifestyle
 

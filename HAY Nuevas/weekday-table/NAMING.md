@@ -2,14 +2,14 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Tamaño | Color |
+| SKU | Color | Tamaño |
 |---|---|---|
-| AD125-C951-AM96 | L180 x W66 x H74 | Azul acero |
-| AD125-C951-AM86 | L180 x W66 x H74 | Natural |
-| AD125-C951-AM95 | L180 x W66 x H74 | Oliva |
-| AD125-C952-AM96 | L230 x W83 x H74 | Azul acero |
-| AD125-C952-AM86 | L230 x W83 x H74 | Natural |
-| AD125-C952-AM95 | L230 x W83 x H74 | Oliva |
+| AD125-C951-AM95 | Olive | L180 x W66 x H74 |
+| AD125-C951-AM96 | Steel blue | L180 x W66 x H74 |
+| AD125-C951-AM86 | Water-based | L180 x W66 x H74 |
+| AD125-C952-AM95 | Olive | L230 x W83 x H74 |
+| AD125-C952-AM96 | Steel blue | L230 x W83 x H74 |
+| AD125-C952-AM86 | Water-based | L230 x W83 x H74 |
 
 ## File naming pattern para lifestyle
 

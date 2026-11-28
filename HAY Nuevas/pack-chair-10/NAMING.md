@@ -2,14 +2,14 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Patas | Color |
+| SKU | Color | Patas |
 |---|---|---|
-| AG150-G296-AA51-01UF | Roble aceitado | Azul ceniza |
-| AG150-G295-AA51-01UF | Roble aceitado | Gris tiza |
-| AG150-G298-AA51-01UF | Roble aceitado | Marrón grafito |
-| AG150-G294-AA51-01UF | Roble aceitado | Rojo casco |
-| AG150-G297-AA51-01UF | Roble aceitado | Verde palma |
-| AG151-G298-AA51-01UF | Roble negro hierro | Marrón grafito |
+| AG151-G298-AA51-01UF | Graphite brown | Iron black oak |
+| AG150-G296-AA51-01UF | Ash blue | Oiled oak |
+| AG150-G295-AA51-01UF | Chalk grey | Oiled oak |
+| AG150-G298-AA51-01UF | Graphite brown | Oiled oak |
+| AG150-G294-AA51-01UF | Hull red | Oiled oak |
+| AG150-G297-AA51-01UF | Palm green | Oiled oak |
 
 ## File naming pattern para lifestyle
 

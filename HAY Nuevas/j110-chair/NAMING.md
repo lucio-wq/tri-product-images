@@ -2,18 +2,18 @@
 
 ## Variants (from HAY CoreAssortment)
 
-| SKU | Acabado |
+| SKU | Color |
 |---|---|
-| AA573-A213 | Haya natural |
-| AA573-A208 | Haya lacada negra |
-| AA573-A209 | Haya lacada blanca |
-| AA573-B572 | Haya lacada gris cálido |
-| AA573-C451 | Haya lacada salvia |
-| AA573-C455 | Haya lacada verde jade |
-| AA573-C456 | Haya lacada azul pizarra |
-| AA573-A210 | Roble lacado |
-| AA573-A207 | Roble aceitado |
-| AA573-C921 | Roble aceitado oscuro |
+| AA573-A213 | Nature beech |
+| AA573-A208 | Black lacquered beech |
+| AA573-C455 | Jade green lacquered beech |
+| AA573-C451 | Sage lacquered beech |
+| AA573-C456 | Slate blue lacquered beech |
+| AA573-B572 | Warm grey lacquered beech |
+| AA573-A209 | White lacquered beech |
+| AA573-C921 | Dark oiled oak |
+| AA573-A210 | Lacquered oak |
+| AA573-A207 | Oiled oak |
 
 ## File naming pattern para lifestyle
 

@@ -4,11 +4,11 @@
 
 | SKU | Color |
 |---|---|
-| AF631-F649 | Antracita |
-| AF631-F650 | Blanco crema |
-| AF631-F651 | Gris plata |
-| AF631-F652 | Rojo hierro |
-| AF631-F653 | Verde tomillo |
+| AF631-F649 | Anthracite |
+| AF631-F650 | Cream white |
+| AF631-F652 | Iron red |
+| AF631-F651 | Silver grey |
+| AF631-F653 | Thyme green |
 
 ## File naming pattern para lifestyle
 

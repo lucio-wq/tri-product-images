@@ -4,16 +4,16 @@
 
 | SKU | Color |
 |---|---|
-| AB793-B592-AA51-01UF | Azul pizarra |
-| AB793-B598-AA51-01UF | Azul profundo |
-| AB793-E452-AA51-01UF | Blanco crema |
-| AB793-B601-AA51-01UF | Dorado |
-| AB793-B604-AA51-01UF | Marrón sombra |
-| AB793-B610-AA51-01UF | Menta suave |
-| AB793-B589-AA51-01UF | Negro profundo |
-| AB793-B595-AA51-01UF | Rojo escarlata |
-| AB793-B613-AA51-01UF | Rojo uva |
-| AB793-B607-AA51-01UF | Verde otoño |
+| AB793-E452-AA51-01UF | Cream white |
+| AB793-B589-AA51-01UF | Deep black |
+| AB793-B598-AA51-01UF | Deep blue |
+| AB793-B607-AA51-01UF | Fall green |
+| AB793-B601-AA51-01UF | Golden |
+| AB793-B613-AA51-01UF | Grape red |
+| AB793-B595-AA51-01UF | Scarlet red |
+| AB793-B592-AA51-01UF | Slate blue |
+| AB793-B610-AA51-01UF | Soft mint |
+| AB793-B604-AA51-01UF | Umber brown |
 
 ## File naming pattern para lifestyle
 

@@ -4,11 +4,11 @@
 
 | SKU | Color |
 |---|---|
-| AA562-A171-AA51-01UF | Base beige, roble natural |
-| AA561-A174-AA51-01UF | Base negra, roble ahumado |
-| AA561-A204-AA51-01UF | Base negra, roble ladrillo oscuro |
-| AA561-A171-AA51-01UF | Base negra, roble natural |
-| AA561-A153-AA51-01UF | Base negra, roble negro |
+| AA562-A171-AA51-01UF | Beige / Lacquered oak |
+| AA561-A153-AA51-01UF | Black / Black lacquered oak |
+| AA561-A204-AA51-01UF | Black / Dark brick lacquered oak |
+| AA561-A171-AA51-01UF | Black / Lacquered oak |
+| AA561-A174-AA51-01UF | Black / Smoked lacquered oak |
 
 ## File naming pattern para lifestyle
 
